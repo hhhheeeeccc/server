@@ -1,4 +1,4 @@
-# نزّل الفيديو — Nazzil Video
+# MG Save — Nazzil Video
 
 تطبيق أندرويد لتحميل الفيديوهات والصور من إنستغرام والمواقع الأخرى، بواجهة عربية كاملة، ومع متصفح ذكي داخلي يلتقط روابط الفيديو (mp4 / m3u8 / mpd) من أي صفحة ويب ويحمّلها بجوداتها.
 
@@ -6,4 +6,4 @@
 
 - ملف `VERSION` يحدد أحدث إصدار (الاسم / الكود / رابط APK المباشر).
 - التطبيق يفحص التحديث تلقائيًا كل 6 ساعات، ومن الإعدادات زر «البحث عن تحديث».
-- أحدث APK: [Nazzil-Video-v2.20.10.apk](https://raw.githubusercontent.com/hhhheeeeccc/server/main/Nazzil-Video-v2.20.10.apk)
+- أحدث APK: [MG-Save-v2.20.11.apk](https://raw.githubusercontent.com/hhhheeeeccc/server/main/MG-Save-v2.20.11.apk)
