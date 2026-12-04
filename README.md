@@ -6,4 +6,4 @@
 
 - ملف `VERSION` يحدد أحدث إصدار (الاسم / الكود / رابط APK المباشر).
 - التطبيق يفحص التحديث تلقائيًا كل 6 ساعات، ومن الإعدادات زر «البحث عن تحديث».
-- أحدث APK: [Nazzil-Video-v2.20.8.apk](https://raw.githubusercontent.com/hhhheeeeccc/server/main/Nazzil-Video-v2.20.8.apk)
+- أحدث APK: [Nazzil-Video-v2.20.9.apk](https://raw.githubusercontent.com/hhhheeeeccc/server/main/Nazzil-Video-v2.20.9.apk)
