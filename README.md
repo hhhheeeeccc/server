@@ -6,4 +6,4 @@
 
 - ملف `VERSION` يحدد أحدث إصدار (الاسم / الكود / رابط APK المباشر).
 - التطبيق يفحص التحديث تلقائيًا كل 6 ساعات، ومن الإعدادات زر «البحث عن تحديث».
-- أحدث APK: [MG-Save-v2.20.11.apk](https://raw.githubusercontent.com/hhhheeeeccc/server/main/MG-Save-v2.20.11.apk)
+- أحدث APK: [MG-Save-v2.27.2.apk](https://raw.githubusercontent.com/hhhheeeeccc/server/main/MG-Save-v2.27.2.apk)
